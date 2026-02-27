@@ -1,0 +1,5 @@
+{
+  "typescript.experimental.useTsgo": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "oxc.oxfmt"
+}
